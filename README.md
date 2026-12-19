@@ -1,6 +1,4 @@
-# [NOTICE] This repo is being deprecated
-
-I developed this integration because the official Home Assistant integration did not provide the information I needed, such as the total number of wireless devices per AP or ESSID. However, the [Unifi Network integration](https://www.home-assistant.io/integrations/unifi/) now supports this functionality, so I am deprecating my integration in favor of the official one, which is better supported and more efficiently coded. 
+> This is a fork of [clyra/unifics](https://github.com/clyra/unifics), which its author has deprecated. It only carries the fixes needed to keep the sensor working on current Home Assistant releases.
 
 # Unifi Counter Sensor
 
@@ -11,13 +9,11 @@ shows the devices per AP and per ESSID as attributes of the sensor.
 
 ## Install
 
-To install via the HACS UI on Home Assistant:
-1. Visit the HACS Integrations pane
-2. Select the three dots in the top right hand corner & select 'Custom repositories'
-3. Add https://github.com/clyra/unifics as the Repository and select Integration as the category.
-4. 'Unifi Counter Sensor' should now show up as a new integration, click Download.
-5. Restart Home Assistant.
-6. Configure the integration (as per the next section)
+To install via the Marketplace in Home Assistant:
+1. Add https://github.com/elarsson1/unifics as a custom repository, with Integration as the category.
+2. Download 'Unifi Counter Sensor'.
+3. Restart Home Assistant.
+4. Configure the integration (as per the next section)
 
 To manually install the integration:
 1. Copy the `custom_components/unifics` folder and all of its files to your `config/custom_components` directory in Home Assistant.
